@@ -1,0 +1,184 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL;
+
+const stats = [
+  ['6+', 'Years in Multifinance IT & Governance', 6, '+'],
+  ['20+', 'Vendor-Related Projects Led', 20, '+'],
+  ['7', 'New System Projects', 7, ''],
+  ['40+', 'Projects Under Team Scope', 40, '+'],
+  ['8', 'Direct Reports Led', 8, '']
+];
+
+const projects = [
+  ['01', 'GRAN Mobile (Grading Anywhere)', 'Mobile System · Repossession · FIFGROUP', 'Digitized and mobilized the repossession workflow, from unit handover by collectors to motorcycle accessory checks, appraisal, monthly stock opname, and refinancing tax assessment. Moved core-system logic into a mobile experience that reduced taxation SLA from 3 days to 6 hours.', ''],
+  ['02', 'Warehouse Management', 'Web System · Core Integration · Process Digitization', 'Digitized repossessed-unit warehouse operations through a web-based system integrated with the core platform, covering unit receiving, accessory checks, appraisal, stock opname, and email-based soft-copy documentation. Reduced paper use and cut input processing from 3 days to 1 day.', ''],
+  ['03', 'Insurance Claim Module', 'Mobile App · Insurance Integration · Core Integration', 'Built an end-to-end digital claim flow that lets customers request insurance claims from BAF Mobile, then connects the process across the insurance module, core system, and insurance partner data.', ''],
+  ['04', 'New Mobile Collection System', 'Mobile Collection · Real-Time Monitoring · QA', 'Migrated to a new mobile collection platform while adding real-time collector monitoring, daily collection planning, and supervisor QA capabilities. Protected existing core-system integrations while rolling out new field-supervision features.', ''],
+  ['05', 'New Telecollection and Welcoming Call System', 'Telecollection · Assignment Optimization · System Migration', 'Migrated telecollection and welcoming-call operations to a modern platform to resolve system obsolescence, while introducing formula-factor assignment logic for better agent allocation and keeping core-system integrations stable.', ''],
+  ['06', 'Renata (Requirement Analytica)', 'Side Project · AI BRD Analysis · Next.js · Supabase', 'Built an AI-powered BRD analysis platform that turns uploaded or pasted requirements documents into structured requirements, process flows, architecture diagrams, risks, solution mapping, and discovery questions. Includes PDF/TXT upload, streaming AI analysis, six-tab results dashboard, feature deep dives, history, Supabase authentication, RLS-based data privacy, and DeepSeek-powered advisory output.', 'https://github.com/gilangbros-hub/todo'],
+  ['07', 'Money Journal (CatatBoros)', 'Side Project · Personal Finance · Node.js · React Native', 'Built a full-stack personal finance app for daily expense tracking and monthly budget control across web and mobile. Features transaction logging, multi-pocket spending split, monthly budget close/reopen, real-time dashboard charts, gamified streaks and confetti, CSV/Excel export, and email spending alerts.', 'https://github.com/gilangbros-hub/money-journal']
+];
+
+const skills = [
+  ['Business Analysis & Governance', 'Requirements Elicitation · Gap Analysis · BRD · PMP · FSD · RACI Design'],
+  ['Vendor & Stakeholder Management', 'RFP Leadership · Vendor Coordination · Cross-Functional Alignment'],
+  ['Risk & Compliance', 'Enterprise Risk Management · RCSA · Data Residency · PII Protection · ZDR Evaluation'],
+  ['AI & Technical Literacy', 'Dataiku · RAG Architecture · SQL · API & Integration Concepts · Next.js · Supabase']
+];
+---
+<BaseLayout title="Muhammad Gilang Anugrah — IT Business Enablement Lead">
+  <main>
+    <section id="hero" class="hero reveal">
+      <div class="hero-copy">
+        <p class="mono">Player Profile / IT Business Enablement Lead</p>
+        <h1>Muhammad Gilang Anugrah</h1>
+        <p class="lead">Call me Gilang. I bridge technology and business value in multifinance — turning requirements, vendors, systems, and governance into shipped outcomes.</p>
+        <div class="ctas">
+          <a class="button primary" href="mailto:gilang.idries@live.com">Email</a>
+          <a class="button" href="https://wa.me/6281220001281">WhatsApp</a>
+          <a class="button" href="https://id.linkedin.com/in/muhammad-gilang-anugrah-08b736154">LinkedIn</a>
+        </div>
+      </div>
+      <div class="photo"><img src={`${base}profile.png`} alt="Muhammad Gilang Anugrah" /></div>
+    </section>
+
+    <section id="value" class="summary reveal">
+      <h2>Executive summary</h2>
+      <div>
+        <p class="lead">Multifinance runs on systems, vendors, and risk controls behind the scenes. My work is making sure those decisions serve business outcomes, from requirements to rollout.</p>
+        <div class="stats">
+          {stats.map(([value, label, target, suffix]) => <div class="stat"><strong data-count={target} data-suffix={suffix}>0</strong><span class="mono">{label}</span></div>)}
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <p class="mono">Experience</p>
+      <h2>Bussan Auto Finance</h2>
+      <div class="timeline">
+        <article class="card">
+          <div class="card-head"><h3>IT Business Enablement Lead</h3><span class="mono">07/2025–Present</span></div>
+          <ul>
+            <li>Sole-handled implementation of a new telecollection system, owning requirements gathering, solution design, and end-to-end delivery.</li>
+            <li>Key contributor in the new mobile collection system, driving requirement analysis and solution design from planning through deployment.</li>
+            <li>Lead and mentor a cross-functional team of business analysts and project staff to drive on-time delivery through coaching and performance management.</li>
+            <li>Partner with IT and business stakeholders to align delivery priorities, manage risks, and protect business continuity across active projects.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-head"><h3>IT Business Enablement Specialist</h3><span class="mono">03/2022–07/2025</span></div>
+          <ul>
+            <li>Managed end-to-end IT requirements and solutioning for business needs, producing BRD, PMP, and FSD documentation.</li>
+            <li>Oversaw timelines, budget, and resource allocation across multiple concurrent projects.</li>
+            <li>Served as primary point of contact for issue resolution, coordinating across stakeholders for prompt fixes.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-head"><h3>IT Business Analyst — FIFGROUP</h3><span class="mono">10/2019–12/2021</span></div>
+          <ul>
+            <li>Owned end-to-end IS solutioning across Inventory Warehouse Management and Litigation modules, from requirement elicitation to UAT sign-off.</li>
+            <li>Translated business needs into BRD, FSD, and UAT scenarios covering full acceptance criteria.</li>
+            <li>Designed UI/UX and functional specifications for GRAN Mobile, an inventory management mobile application, from concept to deployable design.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <p class="mono">Projects</p>
+      <h2>Case files</h2>
+      <div class="grid">
+        {projects.map(([no, title, tags, body, href]) => <article class="card project-card" tabindex="0"><div class="card-head"><span class="mono">CASE NO. {no}</span><span class="mono">{tags}</span></div><h3>{title}</h3><p>{body}</p><div class="case-actions"><button class="case-toggle" type="button" aria-expanded="false">Open case file</button>{href && <a class="case-link" href={href}>GitHub</a>}</div></article>)}
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <p class="mono">Skills & Certifications</p>
+      <h2>Built for IT-business translation</h2>
+      <div class="skills">
+        {skills.map(([title, body]) => <article class="card"><h3>{title}</h3><p>{body}</p></article>)}
+        <article class="card"><h3>Certifications</h3><p>PMI – Professional Business Analysis (In Progress) · Project Management Fundamentals (In Progress) · Lean Six Sigma Yellow Belt · Business Analysis Fundamentals</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+      <p class="mono">Contact</p>
+      <h2>Let's bridge technology and business outcomes.</h2>
+      <p class="lead">Off the clock: driven by perseverance, curiosity, and building things that keep getting better.</p>
+      <div class="ctas">
+        <a class="button primary" href="mailto:gilang.idries@live.com">gilang.idries@live.com</a>
+        <a class="button" href="https://wa.me/6281220001281">WhatsApp</a>
+        <a class="button" href="https://id.linkedin.com/in/muhammad-gilang-anugrah-08b736154">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+  <nav class="dock" aria-label="Section navigation">
+    <a href="#hero">Hero</a>
+    <a href="#value">Value</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <script>
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const dockLinks = [...document.querySelectorAll('.dock a')];
+    const sections = dockLinks.map((link) => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+    const setActive = (id) => dockLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === `#${id}`));
+
+    new IntersectionObserver((entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible) setActive(visible.target.id);
+    }, { threshold: [0.35, 0.6] }).observe(sections[0]);
+
+    sections.slice(1).forEach((section) => new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting) setActive(section.id);
+    }, { rootMargin: '-45% 0px -45% 0px' }).observe(section));
+
+    document.querySelectorAll('.project-card').forEach((card) => {
+      const button = card.querySelector('.case-toggle');
+      const toggle = () => {
+        const open = card.classList.toggle('open');
+        button.textContent = open ? 'Close case file' : 'Open case file';
+        button.setAttribute('aria-expanded', String(open));
+      };
+      button.addEventListener('click', toggle);
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') toggle();
+      });
+    });
+
+    document.querySelectorAll('.card').forEach((card) => {
+      card.addEventListener('pointermove', (event) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+      });
+    });
+
+    const countStats = (entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        const el = entry.target;
+        const target = Number(el.dataset.count || 0);
+        const suffix = el.dataset.suffix || '';
+        if (reduceMotion) {
+          el.textContent = `${target}${suffix}`;
+          return;
+        }
+        const started = performance.now();
+        const tick = (now) => {
+          const progress = Math.min((now - started) / 900, 1);
+          el.textContent = `${Math.floor(target * (1 - Math.pow(1 - progress, 3)))}${suffix}`;
+          if (progress < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    };
+    const statObserver = new IntersectionObserver(countStats, { threshold: 0.5 });
+    document.querySelectorAll('[data-count]').forEach((stat) => statObserver.observe(stat));
+  </script>
+</BaseLayout>
